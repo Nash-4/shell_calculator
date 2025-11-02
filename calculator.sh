@@ -1,7 +1,7 @@
 #!/bin/bash
 
-#set -x
-set -euo pipefail
+set -x
+#set -euo pipefail
 
 # the calculation function
 calc(){
